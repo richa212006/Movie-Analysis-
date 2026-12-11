@@ -45,15 +45,16 @@ The dataset contains IMDb movie information such as:
 Refer to the images 
 
 # Notebook
-The complete analysis is available in th:
+The complete analysis is available in the Google Colab notebook:
 
 "IMDb_Movie_Analysis.ipynb"
 
 # How to Run
 1. Clone this repository.
-2. Install the required libraries.
-3. Open the notebook in Jupyter Notebook, JupyterLab, or Google Colab.
-4. Run the cells from top to bottom.
+2. Open Google Colab.
+3. Upload the .ipynb notebook and in it upload movies.csv dataset.
+4. Install the required libraries.
+5. Run the cells from top to bottom.
 
 # Requirements
 Install dependencies using:
